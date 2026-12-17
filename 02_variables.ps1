@@ -1,4 +1,4 @@
-$nombre = "Cesar Enrique Medang Mico"
+$nombre = "Cesar Enrique Medang Mico Mbasogo"
 $edad = 25
 $ciclo = "ASIR"
 
